@@ -72,10 +72,10 @@ SAT has a nice tradition of making solver public and open source. As Yogi Berra 
 Three very important whose source code is informative to read are GRASP, Chaff and MiniSAT. These are important or (historical) state of the art solvers.
 
 * MiniSAT(2003) - Famous for being good, short (2k LOC), and introducing incremental SAT, MiniSAT is still widely used. Clear and worth reading espcially version 1.12! [code](https://github.com/niklasso/minisat) ⭐ 1,205 | 🐛 40 | 🌐 C++ | 📅 2024-04-28 |  [paper](http://minisat.se/downloads/MiniSat.pdf)
-* CryptoMiniSAT (2009) - Uses XOR primitive  - [code](https://github.com/msoos/cryptominisat) ⭐ 949 | 🐛 4 | 🌐 C++ | 📅 2026-11-22 | [paper](https://www.msoos.org/wordpress/wp-content/uploads/2011/03/Extending_SAT_2009.pdf)
-* Kissat (2020) - -  [code](https://github.com/arminbiere/kissat) ⭐ 694 | 🐛 21 | 🌐 C | 📅 2026-10-23
-* CaDiCaL (2019) - [paper](https://cca.informatik.uni-freiburg.de/papers/Biere-SAT-Competition-2018-solvers.pdf) | [code](https://github.com/arminbiere/cadical) ⭐ 647 | 🐛 33 | 🌐 C++ | 📅 2026-12-01
-* Glucose (2009) -  Introduced different heuristics for SAT and UNSAT - [code](https://github.com/audemard/glucose) ⭐ 159 | 🐛 2 | 🌐 C++ | 📅 2026-10-05 | [paper](https://univ-artois.hal.science/hal-03299473/file/preprint.pdf)
+* CryptoMiniSAT (2009) - Uses XOR primitive  - [code](https://github.com/msoos/cryptominisat) ⭐ 949 | 🐛 4 | 🌐 C++ | 📅 2026-12-02 | [paper](https://www.msoos.org/wordpress/wp-content/uploads/2011/03/Extending_SAT_2009.pdf)
+* Kissat (2020) - -  [code](https://github.com/arminbiere/kissat) ⭐ 695 | 🐛 21 | 🌐 C | 📅 2026-10-23
+* CaDiCaL (2019) - [paper](https://cca.informatik.uni-freiburg.de/papers/Biere-SAT-Competition-2018-solvers.pdf) | [code](https://github.com/arminbiere/cadical) ⭐ 650 | 🐛 33 | 🌐 C++ | 📅 2026-12-02
+* Glucose (2009) -  Introduced different heuristics for SAT and UNSAT - [code](https://github.com/audemard/glucose) ⭐ 160 | 🐛 2 | 🌐 C++ | 📅 2026-10-05 | [paper](https://univ-artois.hal.science/hal-03299473/file/preprint.pdf)
 * SBVA-CaDiCaL (2023) - overall winner in SAT competition. Develops heuristic for structured bounded variable addition (SBVA), a preprocessing technique which automatically reencodes formulas by introducing new variables to eliminating clauses which frequently results in reducing formula size. [code](https://github.com/hgarrereyn/SBVA) ⭐ 47 | 🐛 2 | 🌐 C++ | 📅 2024-04-26 [paper](https://arxiv.org/pdf/2307.01904)
 * GRASP (1996) -  GRASP pioneered the modern approach of CDCL. - [code](https://github.com/satmuseum/grasp) ⭐ 0 | 🐛 0 | 🌐 C++ | 📅 2015-10-30 | [paper](https://www.cs.cmu.edu/~emc/15-820A/reading/grasp_iccad96.pdf)
 * WalkSAT (1994) - local search - [code](https://gitlab.com/HenryKautz/Walksat) | [project page](https://henrykautz.com/walksat/index.html)
@@ -86,7 +86,7 @@ Three very important whose source code is informative to read are GRASP, Chaff a
 
 ### Other solvers of interest:
 
-* [gopher](https://github.com/crillab/gophersat) ⭐ 390 | 🐛 6 | 🌐 Go | 📅 2025-07-07 - solver written in Go
+* [gopher](https://github.com/crillab/gophersat) ⭐ 391 | 🐛 6 | 🌐 Go | 📅 2025-07-07 - solver written in Go
 * [varisat](https://github.com/jix/varisat) ⭐ 290 | 🐛 25 | 🌐 Rust | 📅 2022-11-02 - solver written in Rust
 * [Satch](https://github.com/arminbiere/satch) ⭐ 128 | 🐛 1 | 🌐 C | 📅 2026-02-10 - expository solver by Armin Biere
 * MergeSAT (2021) - [code](https://github.com/conp-solutions/mergesat) ⭐ 42 | 🐛 6 | 🌐 C++ | 📅 2023-11-20
@@ -133,7 +133,7 @@ MaxSAT is the problem of the finding the maximum number of clauses which can be 
 
 Solvers include:
 
-* [Loandra](https://github.com/jezberg/loandra) ⭐ 20 | 🐛 0 | 🌐 C++ | 📅 2026-04-23 (MaxSAT)
+* [Loandra](https://github.com/jezberg/loandra) ⭐ 21 | 🐛 0 | 🌐 C++ | 📅 2026-04-23 (MaxSAT)
 * [MUSer](https://github.com/meelgroup/muser) ⭐ 3 | 🐛 0 | 🌐 C++ | 📅 2019-09-11 (MUSer)
 
 ### SharpSAT Solvers
@@ -160,8 +160,8 @@ Satisfiable Modulo Theory (SMT) solvers are generally built on top of SAT solver
 
 Solvers include:
 
-* [Z3](https://github.com/Z3Prover/z3) ⭐ 13,029 | 🐛 55 | 🌐 C++ | 📅 2026-12-01
-* [Bitwuzla](https://github.com/bitwuzla/bitwuzla) ⭐ 420 | 🐛 12 | 🌐 SMT | 📅 2026-11-30 (successor to Boolector)
+* [Z3](https://github.com/Z3Prover/z3) ⭐ 13,038 | 🐛 55 | 🌐 C++ | 📅 2026-12-03
+* [Bitwuzla](https://github.com/bitwuzla/bitwuzla) ⭐ 421 | 🐛 11 | 🌐 SMT | 📅 2026-12-02 (successor to Boolector)
 * [cvc5](https://cvc5.github.io/)
 
 ### CSP Solvers
@@ -182,8 +182,8 @@ CSP solvers include:
 
 Solvers include:
 
-* HiGHS [project](https://highs.dev/) [code](https://github.com/ERGO-Code/HiGHS) ⭐ 1,965 | 🐛 159 | 🌐 C++ | 📅 2026-12-01
-* CBC [code](https://github.com/coin-or/Cbc) ⭐ 1,028 | 🐛 58 | 🌐 C++ | 📅 2026-11-28
+* HiGHS [project](https://highs.dev/) [code](https://github.com/ERGO-Code/HiGHS) ⭐ 1,968 | 🐛 166 | 🌐 C++ | 📅 2026-12-02
+* CBC [code](https://github.com/coin-or/Cbc) ⭐ 1,030 | 🐛 58 | 🌐 C++ | 📅 2026-11-28
 * SCIP [project](https://scipopt.org/)
 
 ## Other Software and Libraries
@@ -209,7 +209,7 @@ Many complex problems can be solved by compiling the problem into a SAT encoding
 
 ### Configuration of Solvers
 
-* SMAC Bayesian Hyperparameter optimisation [code](https://github.com/automl/SMAC3) ⭐ 1,274 | 🐛 113 | 🌐 Python | 📅 2026-11-30
+* SMAC Bayesian Hyperparameter optimisation [code](https://github.com/automl/SMAC3) ⭐ 1,275 | 🐛 109 | 🌐 Python | 📅 2026-12-02
 * SpySMAC [code](https://github.com/sfalkner/SpySMAC) ⭐ 6 | 🐛 7 | 🌐 Python | 📅 2017-05-08
 
 ## Research
@@ -319,4 +319,4 @@ The handbook of SAT is an excellent and comprehensive resources.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
